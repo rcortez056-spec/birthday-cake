@@ -57,3 +57,6 @@ if __name__ == "__main__":
     with open("cake.json", "w") as f:
         json.dump(cake, f)
     print(f"{len(cake['candles'])} candles")
+    for c in cake["candles"]:
+        if c["state"] == "smoking":
+            print(f"smoking: {c['name']}")
